@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kitchen Display</title>
+    <link rel="stylesheet" href="kitchen-styles.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="logo-section">
+            <div class="logo-placeholder">
+                <!-- Replace with your logo -->
+                🍽️
+            </div>
+            <div class="restaurant-info">
+                <h1>KAS Korean Restaurant</h1>
+                <div class="subtitle">Kitchen Display - Food Court Talatamaty</div>
+            </div>
+        </div>
+        
+        <div class="kitchen-status">
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span id="updateStatus">LIVE - Updated: <span id="currentTime">--:--</span></span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="orders-container">
+        <table class="orders-table" id="ordersTable">
+            <thead class="table-header">
+                <tr>
+                    <th style="width: 100px;">Commande</th>
+                    <th style="width: 120px;">Heure</th>
+                    <th>Details</th>
+                    <th style="width: 100px;">Durée</th>
+                </tr>
+            </thead>
+            <tbody id="ordersTableBody">
+                <!-- Orders will be inserted here -->
+            </tbody>
+        </table>
+        
+        <div id="emptyState" class="empty-state">
+            <div class="icon">🍽️</div>
+            <h3>Aucune commande en cours</h3>
+            <p>En attente d'une nouvelle commande</p>
+        </div>
+    </div>
+
+    <script src="kitchen-script.js"></script>
+</body>
+</html>

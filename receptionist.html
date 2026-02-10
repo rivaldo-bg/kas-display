@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Receptionist - Commande</title>
+    <link rel="stylesheet" href="receptionist-styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📱 Gestion de commandes</h1>
+            <div class="subtitle">KAS Korean Resaturant</div>
+        </div>
+        
+        <div class="content">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="menuItems">Menu</label>
+                    <select id="menuItems">
+                        <option value="">Choisir...</option>
+                        <option value="Maki Coréen Thon | Gim-Bab chamchi">Maki Coréen Thon | Gim-Bab chamchi</option>
+                        <option value="Maki Coréen Légumes | Gim-Bab Yachet">Maki Coréen Légumes | Gim-Bab Yachet</option>
+                        <option value="Maki Coréen Jambon | Gim-Bab">Maki Coréen Jambon | Gim-Bab</option>
+                        <option value="Maki Coréen Fromage | Chesse Gim Bab">Maki Coréen Fromage | Chesse Gim Bab"</option>
+                        <option value="Ramen Coréen Fromage | Cheese">Ramen Coréen Fromage | Cheese</option>
+                        <option value="Ramen  Coréen Thon | Chamchi">Ramen  Coréen Thon | Chamchi</option>
+                        <option value="Ramen Coréen Originaux |"> Ramen Coréen Originaux</option>
+                        <option value="Ramen Jambon et Fromage |"> Ramen Jambon et Fromage</option>
+                        <option value="Ramen Coréen Jambon |"> Ramen Coréen Jambon</option>
+                        <option value="Ramen coréen Fruit de mer | Emoul"> Ramen coréen Fruit de mer | Emoul</option>
+                        <option value="Tteokbokki | Tteok-bok-ki"> Tteokbokki | Tteok-bok-ki</option>
+                        <option value="Tteokbokki au fromage | Chijeu Tteokbokki"> Tteokbokki au fromage | Chijeu Tteokbokki</option>
+                        <option value="Tteokbokki Boulette de poisson et Calamar |"> Tteokbokki Boulette de poisson et Calamar</option>
+                        <option value="Nouilles à la sauce soja noire | Jajang-Myeon">Nouilles à la sauce soja noire | Jajang-Myeon</option>
+                        <option value="Soupe de nouilles epicee au porc | Jjam Bbong">Soupe de nouilles epicee au porc | Jjam Bbong</option>
+                        <option value="Poulet Frit 500g | Fried Dak Tui-Gim">Poulet Frit 500g | Fried Dak Tui-Gim</option>
+                        <option value="Poulet Frit 300g | Fried Dak Tui-Gim">Poulet Frit 300g | Fried Dak Tui-Gim</option>
+                        <option value="Poulet Frit et Braise 300g | Dak Gang-Jeong">Poulet Frit et Braise 300g | Dak Gang-Jeong</option>
+                        <option value="Poulet Frit et Braise 500g | Dak Gang-Jeong">Poulet Frit et Braise 500g | Dak Gang-Jeong</option>
+                        <option value="Frites | "> Frites</option>
+                        <option value="Poulet Frit Assaisonné 500g | Yang Nyum Dak Tui -Gim">Poulet Frit Assaisonné 500g | Yang Nyum Dak Tui -Gim</option>
+                        <option value="Poulet Frit Assaisonné 300g | Yang Nyum Dak Tui -Gim">Poulet Frit Assaisonné 300g | Yang Nyum Dak Tui -Gim</option>
+                        <option value="Ailes de poulet 4p |"> Ailes de poulet 4p</option>
+                        <option value="Poitrine de Porc Grillé (2 plates) | Sam-Gyeop Sal">Poitrine de Porc Grillé (2 plates) | Sam-Gyeop Sal</option>
+                        <option value="Bulgogi de Porc | Dwaeji Bulgogi">Bulgogi de Porc | Dwaeji Bulgogi</option>
+                        <option value="Porc Sauté épicé | Je-Yuk-bok-Eum">Porc Sauté épicé | Je-Yuk-bok-Eum</option>
+                        <option value="Calamar et Porc Sautées Épicés | O Sam Bul Go Gi">Calamar et Porc Sautées Épicés | O Sam Bul Go Gi</option>
+                        <option value="Bibimbap | Bi-Bim Bab">Bibimbap | Bi-Bim Bab</option>
+                        <option value="Escalope de Porc | Don-Ka-Seu">Escalope de Porc | Don-Ka-Seu</option>
+                        <option value="Calamar Sauté | O Jing-Eo Bok-Eum">Calamar Sauté | O Jing-Eo Bok-Eum</option>
+                        <option value="Ham Stew (2 portions) | Haem buem jiga">Ham Stew (2 portions) | Haem buem jiga</option>
+                        <option value="Soupe de poisson épicée | Mae-Un-Tang">Soupe de poisson épicée | Mae-Un-Tang</option>
+                        <option value="Ragoût de tofu (2portions) | Dubu-Jeon-Go">Ragoût de tofu (2portions) | Dubu-Jeon-Go</option>
+                        <option value="Ragoût d'Abat (2portions) | Gop-Chang-Jeon-Gol">Ragoût d'Abat (2portions) | Gop-Chang-Jeon-Gol)</option>
+                         <option value="THE VERT Coreenne 10000 | KOREAN Green TEA">THE VERT Coreenne 10000 | KOREAN Green TEA</option>
+                         <option value="THE VERT Coreen 6000 | KOREAN Green TEA">THE VERT Coreen 6000 | KOREAN Green TEA</option>
+                         <option value="CAFE Noire | BLACK Cofee">CAFE Noire | BLACK Cofee</option>
+                         <option value="CAFE au Lait | BLACK Cofee">CAFE au Lait | BLACK Cofee</option>
+                         <option value="EXPRESSO |"> EXPRESSO</option>
+                         <option value="Limonade fait maison | Boisson Fraiche"> Limonade fait maison</option>
+                         <option value="Salade de fruits à la glace |"> Salade de fruits à la glace</option>
+                        <option value="Salade de fruit aux yaourts |"> Salade de fruit aux yaourts</option>
+                        <option value="Café liégeois |"> Café liégeois</option>
+                        <option value="Crêpe au chocolat |"> Crêpe au chocolat</option>
+                        <option value="Cône de crêpe gourmand au chocolat |"> Cône de crêpe gourmand au chocolat</option>
+                        <option value="Vary 2000 Ariary"> Vary 2000 Ariary</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quantity">Quantité</label>
+                    <input type="number" id="quantity" value="1" min="1" max="99">
+                </div>
+                
+                <div class="form-group">
+                    <label for="orderType">Type</label>
+                    <select id="orderType">
+                        <option value="local">🏠 Local</option>
+                        <option value="delivery">🚚 A emporter</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="instructions">Instructions (Facultatif)</label>
+                    <textarea id="instructions" rows="2" placeholder="e.g., Pas d'ognions, Extra sauce, Allergies..."></textarea>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="sendOrder()">
+                    📤 Envoyer à la cuisine
+                </button>
+                <button class="btn btn-danger" onclick="clearAllOrders()">
+                    🗑️ Effacer toutes les commandes
+                </button>
+            </div>
+            
+            <div id="statusMessage" class="status-message"></div>
+            
+            <div class="recent-orders">
+                <h3>📋 Commande envoyée</h3>
+                <div id="sentOrdersList">
+                    <!-- Orders will appear here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="receptionist-script.js"></script>
+</body>
+</html>
