@@ -41,6 +41,6 @@ npm start
 
 ## Notes
 
-- Built for and actively used by a local restaurant in Madagascar
+- Built for and actively used by a local restaurant in Madagascar since January 2026
 - `node_modules/` and `dist/` are excluded from the repository
 - Run `npm install` after cloning to restore dependencies
