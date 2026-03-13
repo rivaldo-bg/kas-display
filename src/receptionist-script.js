@@ -37,7 +37,7 @@
             playNotificationSound();
             
             // Show success message
-            showStatus(`✅ Order sent to kitchen! (${quantity}x ${item})`, "success");
+            showStatus(`✅ Commande envoyée à la cuisine! (${quantity}x ${item})`, "success");
             
             // Clear form
             document.getElementById('menuItems').value = '';
@@ -58,13 +58,13 @@
             
             const orderTypeBadge = order.orderType === 'local' ? 
                 '<span class="badge badge-local">Local</span>' : 
-                '<span class="badge badge-delivery">Delivery</span>';
+                '<span class="badge badge-delivery">A emporter</span>';
             
             div.innerHTML = `
                 <div>
                     <strong>${order.item}</strong> ${orderTypeBadge}
-                    <div>Quantity: ${order.quantity}</div>
-                    ${order.instructions ? `<div style="color: #666; font-size: 14px; margin-top: 5px;">📝 ${order.instructions}</div>` : ''}
+                    <div>Quantité: ${order.quantity}</div>
+                    ${order.instructions ? `<div style="color: #667; font-size: 14px; margin-top: 5px;">📝 ${order.instructions}</div>` : ''}
                     <small>⏰ ${order.time}</small>
                 </div>
             `;

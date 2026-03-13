@@ -41,7 +41,7 @@
             try {
                 let orders = JSON.parse(localStorage.getItem('kitchenOrders')) || [];
                 const now = Date.now();
-                const twoMinutesAgo = now - 300000; // 2 minutes in milliseconds
+                const twoMinutesAgo = now - 300000; // 5 minutes in milliseconds
                 
                 // Filter out orders older than 2 minutes
                 const activeOrders = orders.filter(order => order.id > twoMinutesAgo);
